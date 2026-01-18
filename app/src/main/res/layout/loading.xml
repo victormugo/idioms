@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D2D7D3"
+    tools:context=".Loading" >
+
+    <TextView
+        android:id="@+id/TextViewCargando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="60dp"
+        android:ems="10"
+        android:gravity="center_vertical|center_horizontal"
+        android:padding="15dp"
+        android:text="@string/web"
+        android:textColor="#000"
+        android:textSize="35sp" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/TextViewCargando"
+        android:layout_toLeftOf="@+id/imageViewCargando2"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom1" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/imageViewCargando1"
+        android:layout_toLeftOf="@+id/imageViewCargando3"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom2" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/imageViewCargando2"
+        android:layout_toLeftOf="@+id/imageViewCargando4"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom3" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/imageViewCargando3"
+        android:layout_toLeftOf="@+id/imageViewCargando5"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom4" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/imageViewCargando4"
+        android:layout_toLeftOf="@+id/imageViewCargando6"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom5" />
+
+    <ImageView
+        android:id="@+id/imageViewCargando6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignTop="@+id/imageViewCargando5"
+        android:layout_marginRight="62dp"
+        android:contentDescription="@string/description"
+        android:src="@drawable/idiom6" />
+
+</RelativeLayout>

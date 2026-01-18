@@ -1,0 +1,3897 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.victormugo.idioms.Main" >
+
+    <ScrollView
+	    android:layout_width="match_parent"
+	    android:layout_height="match_parent"
+	    android:layout_above="@+id/LayoutBannerIdioms"
+	    android:background="#D2D7D3" >
+	    
+        <RelativeLayout
+	        android:id="@+id/listViewI"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content"
+	        android:layout_marginLeft="15dp"
+	        android:layout_marginRight="15dp"
+	        android:orientation="vertical" >
+			
+	        <!-- I1 -->
+	        <TextView
+	            android:id="@+id/textViewI1English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I1en"
+	            android:layout_below="@id/textViewI1English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI1en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I1es"
+	            android:layout_below="@id/textViewI1Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view1"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="20dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI1es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI1"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view1"
+	            android:layout_alignTop="@id/textViewI1English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I2 -->
+	        <TextView
+	            android:id="@+id/textViewI2English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view1"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI2en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I2en"
+	            android:layout_below="@id/textViewI2English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI2Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI2en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI2es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I2es"
+	            android:layout_below="@id/textViewI2Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view2"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI2es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI2"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view2"
+	            android:layout_alignTop="@id/textViewI2English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I3 -->
+	        <TextView
+	            android:id="@+id/textViewI3English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view2"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI3en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I3en"
+	            android:layout_below="@id/textViewI3English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI3Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI3en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI3es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I3es"
+	            android:layout_below="@id/textViewI3Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view3"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI3es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI3"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view3"
+	            android:layout_alignTop="@id/textViewI3English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I4 -->
+	        <TextView
+	            android:id="@+id/textViewI4English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view3"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI4en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I4en"
+	            android:layout_below="@id/textViewI4English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI4Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI4en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI4es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I4es"
+	            android:layout_below="@id/textViewI4Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view4"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI4es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI4"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view4"
+	            android:layout_alignTop="@id/textViewI4English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I5 -->
+	        <TextView
+	            android:id="@+id/textViewI5English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view4"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI5en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I5en"
+	            android:layout_below="@id/textViewI5English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI5Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI5en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI5es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I5es"
+	            android:layout_below="@id/textViewI5Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view5"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI5es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI5"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view5"
+	            android:layout_alignTop="@id/textViewI5English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I6 -->
+	        <TextView
+	            android:id="@+id/textViewI6English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view5"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI6en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I6en"
+	            android:layout_below="@id/textViewI6English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI6Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI6en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI6es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I6es"
+	            android:layout_below="@id/textViewI6Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view6"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI6es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI6"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view6"
+	            android:layout_alignTop="@id/textViewI6English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I7 -->
+	        <TextView
+	            android:id="@+id/textViewI7English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view6"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI7en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I7en"
+	            android:layout_below="@id/textViewI7English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI7Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI7en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI7es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I7es"
+	            android:layout_below="@id/textViewI7Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view7"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI7es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI7"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view6"
+	            android:layout_alignTop="@id/textViewI7English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I8 -->
+	        <TextView
+	            android:id="@+id/textViewI8English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view7"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI8en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I8en"
+	            android:layout_below="@id/textViewI8English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI8Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI8en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI8es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I8es"
+	            android:layout_below="@id/textViewI8Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view8"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI8es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI8"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view8"
+	            android:layout_alignTop="@id/textViewI8English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I9 -->
+	        <TextView
+	            android:id="@+id/textViewI9English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view8"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI9en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I9en"
+	            android:layout_below="@id/textViewI9English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI9Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI9en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI9es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I9es"
+	            android:layout_below="@id/textViewI9Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view9"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI9es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI9"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view9"
+	            android:layout_alignTop="@id/textViewI9English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I10 -->
+	        <TextView
+	            android:id="@+id/textViewI10English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view9"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI10en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I10en"
+	            android:layout_below="@id/textViewI10English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI10Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI10en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI10es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I10es"
+	            android:layout_below="@id/textViewI10Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view10"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI10es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI10"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view10"
+	            android:layout_alignTop="@id/textViewI10English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I11 -->
+	        <TextView
+	            android:id="@+id/textViewI11English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view10"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI11en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I11en"
+	            android:layout_below="@id/textViewI11English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI11Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI11en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI11es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I11es"
+	            android:layout_below="@id/textViewI11Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view11"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI11es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI11"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view11"
+	            android:layout_alignTop="@id/textViewI11English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I12 -->
+	        <TextView
+	            android:id="@+id/textViewI12English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view11"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI12en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I12en"
+	            android:layout_below="@id/textViewI12English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI12Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI12en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI12es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I12es"
+	            android:layout_below="@id/textViewI12Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view12"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI12es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI12"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view12"
+	            android:layout_alignTop="@id/textViewI12English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I13 -->
+	        <TextView
+	            android:id="@+id/textViewI13English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view12"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI13en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I13en"
+	            android:layout_below="@id/textViewI13English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI13Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI13en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI13es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I13es"
+	            android:layout_below="@id/textViewI13Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view13"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI13es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI13"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view13"
+	            android:layout_alignTop="@id/textViewI13English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I14 -->
+	        <TextView
+	            android:id="@+id/textViewI14English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view13"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI14en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I14en"
+	            android:layout_below="@id/textViewI14English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI14Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI14en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI14es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I14es"
+	            android:layout_below="@id/textViewI14Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view14"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI14es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI14"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view14"
+	            android:layout_alignTop="@id/textViewI14English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I15 -->
+	        <TextView
+	            android:id="@+id/textViewI15English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view14"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI15en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I15en"
+	            android:layout_below="@id/textViewI15English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI15Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI15en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI15es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I15es"
+	            android:layout_below="@id/textViewI15Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view15"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI15es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI15"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view15"
+	            android:layout_alignTop="@id/textViewI15English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I16 -->
+	        <TextView
+	            android:id="@+id/textViewI16English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view15"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI16en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I16en"
+	            android:layout_below="@id/textViewI16English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI16Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI16en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI16es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I16es"
+	            android:layout_below="@id/textViewI16Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view16"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI16es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI16"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view16"
+	            android:layout_alignTop="@id/textViewI16English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I17 -->
+	        <TextView
+	            android:id="@+id/textViewI17English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view16"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI17en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I17en"
+	            android:layout_below="@id/textViewI17English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI17Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI17en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI17es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I17es"
+	            android:layout_below="@id/textViewI17Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view17"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI17es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI17"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view17"
+	            android:layout_alignTop="@id/textViewI17English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I18 -->
+	        <TextView
+	            android:id="@+id/textViewI18English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view17"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI18en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I18en"
+	            android:layout_below="@id/textViewI18English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI18Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI18en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI18es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I18es"
+	            android:layout_below="@id/textViewI18Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view18"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI18es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI18"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view18"
+	            android:layout_alignTop="@id/textViewI18English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I19 -->
+	        <TextView
+	            android:id="@+id/textViewI19English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view18"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI19en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I19en"
+	            android:layout_below="@id/textViewI19English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI19Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI19en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI19es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I19es"
+	            android:layout_below="@id/textViewI19Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view19"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI19es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI19"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view19"
+	            android:layout_alignTop="@id/textViewI19English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I20 -->
+	        <TextView
+	            android:id="@+id/textViewI20English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view19"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI20en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I20en"
+	            android:layout_below="@id/textViewI20English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI20Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI20en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI20es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I20es"
+	            android:layout_below="@id/textViewI20Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view20"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI20es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI20"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view20"
+	            android:layout_alignTop="@id/textViewI20English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I21 -->
+	        <TextView
+	            android:id="@+id/textViewI21English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view20"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI21en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I21en"
+	            android:layout_below="@id/textViewI21English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI21Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI21en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI21es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I21es"
+	            android:layout_below="@id/textViewI21Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view21"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI21es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI21"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view21"
+	            android:layout_alignTop="@id/textViewI21English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I22 -->
+	        <TextView
+	            android:id="@+id/textViewI22English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view21"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI22en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I22en"
+	            android:layout_below="@id/textViewI22English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI22Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI22en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI22es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I22es"
+	            android:layout_below="@id/textViewI22Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view22"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI22es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI22"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view22"
+	            android:layout_alignTop="@id/textViewI22English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I23 -->
+	        <TextView
+	            android:id="@+id/textViewI23English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view22"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI23en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I23en"
+	            android:layout_below="@id/textViewI23English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI23Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI23en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI23es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I23es"
+	            android:layout_below="@id/textViewI23Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view23"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI23es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI23"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view23"
+	            android:layout_alignTop="@id/textViewI23English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I24 -->
+	        <TextView
+	            android:id="@+id/textViewI24English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view23"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI24en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I24en"
+	            android:layout_below="@id/textViewI24English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI24Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI24en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI24es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I24es"
+	            android:layout_below="@id/textViewI24Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view24"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI24es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI24"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view24"
+	            android:layout_alignTop="@id/textViewI24English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I25 -->
+	        <TextView
+	            android:id="@+id/textViewI25English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view24"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI25en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I25en"
+	            android:layout_below="@id/textViewI25English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI25Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI25en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI25es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I25es"
+	            android:layout_below="@id/textViewI25Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view25"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI25es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI25"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view25"
+	            android:layout_alignTop="@id/textViewI25English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I26 -->
+	        <TextView
+	            android:id="@+id/textViewI26English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view25"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI26en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I26en"
+	            android:layout_below="@id/textViewI26English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI26Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI26en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI26es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I26es"
+	            android:layout_below="@id/textViewI26Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view26"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI26es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI26"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view26"
+	            android:layout_alignTop="@id/textViewI26English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I27 -->
+	        <TextView
+	            android:id="@+id/textViewI27English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view26"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI27en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I27en"
+	            android:layout_below="@id/textViewI27English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI27Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI27en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI27es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I27es"
+	            android:layout_below="@id/textViewI27Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view27"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI27es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI27"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view27"
+	            android:layout_alignTop="@id/textViewI27English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I28 -->
+	        <TextView
+	            android:id="@+id/textViewI28English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view27"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI28en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I28en"
+	            android:layout_below="@id/textViewI28English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI28Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI28en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI28es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I28es"
+	            android:layout_below="@id/textViewI28Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view28"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI28es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI28"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view28"
+	            android:layout_alignTop="@id/textViewI28English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I29 -->
+	        <TextView
+	            android:id="@+id/textViewI29English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view28"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI29en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I29en"
+	            android:layout_below="@id/textViewI29English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI29Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI29en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI29es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I29es"
+	            android:layout_below="@id/textViewI29Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view29"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI29es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI29"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view29"
+	            android:layout_alignTop="@id/textViewI29English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I30 -->
+	        <TextView
+	            android:id="@+id/textViewI30English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view29"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI30en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I30en"
+	            android:layout_below="@id/textViewI30English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI30Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI30en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI30es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I30es"
+	            android:layout_below="@id/textViewI30Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view30"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI30es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI30"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view30"
+	            android:layout_alignTop="@id/textViewI30English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I31 -->
+	        <TextView
+	            android:id="@+id/textViewI31English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view30"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI31en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I31en"
+	            android:layout_below="@id/textViewI31English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI31Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI31en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI31es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I31es"
+	            android:layout_below="@id/textViewI31Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view31"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI31es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI31"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view31"
+	            android:layout_alignTop="@id/textViewI31English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I32 -->
+	        <TextView
+	            android:id="@+id/textViewI32English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view31"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI32en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I32en"
+	            android:layout_below="@id/textViewI32English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI32Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI32en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI32es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I32es"
+	            android:layout_below="@id/textViewI32Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view32"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI32es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI32"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view32"
+	            android:layout_alignTop="@id/textViewI32English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I33 -->
+	        <TextView
+	            android:id="@+id/textViewI33English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view32"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI33en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I33en"
+	            android:layout_below="@id/textViewI33English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI33Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI33en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI33es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I33es"
+	            android:layout_below="@id/textViewI33Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view33"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI33es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI33"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view33"
+	            android:layout_alignTop="@id/textViewI33English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I34 -->
+	        <TextView
+	            android:id="@+id/textViewI34English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view33"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI34en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I34en"
+	            android:layout_below="@id/textViewI34English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI34Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI34en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI34es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I34es"
+	            android:layout_below="@id/textViewI34Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view34"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI34es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI34"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view34"
+	            android:layout_alignTop="@id/textViewI34English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I35 -->
+	        <TextView
+	            android:id="@+id/textViewI35English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view34"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI35en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I35en"
+	            android:layout_below="@id/textViewI35English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI35Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI35en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI35es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I35es"
+	            android:layout_below="@id/textViewI35Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view35"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI35es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI35"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view35"
+	            android:layout_alignTop="@id/textViewI35English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I36 -->
+	        <TextView
+	            android:id="@+id/textViewI36English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view35"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI36en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I36en"
+	            android:layout_below="@id/textViewI36English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI36Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI36en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI36es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I36es"
+	            android:layout_below="@id/textViewI36Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view36"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI36es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI36"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view36"
+	            android:layout_alignTop="@id/textViewI36English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I37 -->
+	        <TextView
+	            android:id="@+id/textViewI37English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view36"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI37en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I37en"
+	            android:layout_below="@id/textViewI37English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI37Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI37en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI37es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I37es"
+	            android:layout_below="@id/textViewI37Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view37"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI37es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI37"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view37"
+	            android:layout_alignTop="@id/textViewI37English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I38 -->
+	        <TextView
+	            android:id="@+id/textViewI38English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view37"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI38en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I38en"
+	            android:layout_below="@id/textViewI38English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI38Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI38en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI38es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I38es"
+	            android:layout_below="@id/textViewI38Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view38"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI38es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI38"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view38"
+	            android:layout_alignTop="@id/textViewI38English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I39 -->
+	        <TextView
+	            android:id="@+id/textViewI39English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view38"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI39en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I39en"
+	            android:layout_below="@id/textViewI39English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI39Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI39en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI39es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I39es"
+	            android:layout_below="@id/textViewI39Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view39"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI39es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI39"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view39"
+	            android:layout_alignTop="@id/textViewI39English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I40 -->
+	        <TextView
+	            android:id="@+id/textViewI40English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view39"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI40en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I40en"
+	            android:layout_below="@id/textViewI40English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI40Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI40en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI40es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I40es"
+	            android:layout_below="@id/textViewI40Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view40"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI40es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI40"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view40"
+	            android:layout_alignTop="@id/textViewI40English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I41 -->
+	        <TextView
+	            android:id="@+id/textViewI41English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view40"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI41en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I41en"
+	            android:layout_below="@id/textViewI41English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI41Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI41en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI41es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I41es"
+	            android:layout_below="@id/textViewI41Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view41"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI41es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI41"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view41"
+	            android:layout_alignTop="@id/textViewI41English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I42 -->
+	        <TextView
+	            android:id="@+id/textViewI42English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view41"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI42en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I42en"
+	            android:layout_below="@id/textViewI42English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI42Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI42en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI42es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I42es"
+	            android:layout_below="@id/textViewI42Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view42"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI42es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI42"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view42"
+	            android:layout_alignTop="@id/textViewI42English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I43 -->
+	        <TextView
+	            android:id="@+id/textViewI43English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view42"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI43en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I43en"
+	            android:layout_below="@id/textViewI43English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI43Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI43en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI43es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I43es"
+	            android:layout_below="@id/textViewI43Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view43"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI43es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI43"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view43"
+	            android:layout_alignTop="@id/textViewI43English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I44 -->
+	        <TextView
+	            android:id="@+id/textViewI44English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view43"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI44en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I44en"
+	            android:layout_below="@id/textViewI44English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI44Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI44en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI44es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I44es"
+	            android:layout_below="@id/textViewI44Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view44"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI44es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI44"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view44"
+	            android:layout_alignTop="@id/textViewI44English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I45 -->
+	        <TextView
+	            android:id="@+id/textViewI45English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view44"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI45en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I45en"
+	            android:layout_below="@id/textViewI45English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI45Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI45en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI45es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I45es"
+	            android:layout_below="@id/textViewI45Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view45"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI45es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI45"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view45"
+	            android:layout_alignTop="@id/textViewI45English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I46 -->
+	        <TextView
+	            android:id="@+id/textViewI46English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view45"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI46en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I46en"
+	            android:layout_below="@id/textViewI46English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI46Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI46en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI46es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I46es"
+	            android:layout_below="@id/textViewI46Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view46"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI46es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI46"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view46"
+	            android:layout_alignTop="@id/textViewI46English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I47 -->
+	        <TextView
+	            android:id="@+id/textViewI47English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view46"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI47en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I47en"
+	            android:layout_below="@id/textViewI47English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI47Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI47en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI47es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I47es"
+	            android:layout_below="@id/textViewI47Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view47"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI47es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI47"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view47"
+	            android:layout_alignTop="@id/textViewI47English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I48 -->
+	        <TextView
+	            android:id="@+id/textViewI48English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view47"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI48en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I48en"
+	            android:layout_below="@id/textViewI48English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI48Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI48en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI48es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I48es"
+	            android:layout_below="@id/textViewI48Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view48"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI48es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI48"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view48"
+	            android:layout_alignTop="@id/textViewI48English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I49 -->
+	        <TextView
+	            android:id="@+id/textViewI49English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view48"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI49en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I49en"
+	            android:layout_below="@id/textViewI49English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI49Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI49en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI49es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I49es"
+	            android:layout_below="@id/textViewI49Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view49"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI49es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI49"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view49"
+	            android:layout_alignTop="@id/textViewI49English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I50 -->
+	        <TextView
+	            android:id="@+id/textViewI50English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view49"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI50en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I50en"
+	            android:layout_below="@id/textViewI50English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI50Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI50en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI50es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I50es"
+	            android:layout_below="@id/textViewI50Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view50"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI50es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI50"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view50"
+	            android:layout_alignTop="@id/textViewI50English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I51 -->
+	        <TextView
+	            android:id="@+id/textViewI51English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view50"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI51en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I51en"
+	            android:layout_below="@id/textViewI51English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI51Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI51en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI51es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I51es"
+	            android:layout_below="@id/textViewI51Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view51"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI51es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI51"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view51"
+	            android:layout_alignTop="@id/textViewI51English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I52 -->
+	        <TextView
+	            android:id="@+id/textViewI52English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view51"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI52en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I52en"
+	            android:layout_below="@id/textViewI52English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI52Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI52en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI52es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I52es"
+	            android:layout_below="@id/textViewI52Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view52"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI52es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI52"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view52"
+	            android:layout_alignTop="@id/textViewI52English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I53 -->
+	        <TextView
+	            android:id="@+id/textViewI53English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view52"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI53en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I53en"
+	            android:layout_below="@id/textViewI53English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI53Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI53en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI53es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I53es"
+	            android:layout_below="@id/textViewI53Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view53"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI53es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI53"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view53"
+	            android:layout_alignTop="@id/textViewI53English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I54 -->
+	        <TextView
+	            android:id="@+id/textViewI54English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view53"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI54en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I54en"
+	            android:layout_below="@id/textViewI54English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI54Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI54en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI54es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I54es"
+	            android:layout_below="@id/textViewI54Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view54"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI54es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI54"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view54"
+	            android:layout_alignTop="@id/textViewI54English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I55 -->
+	        <TextView
+	            android:id="@+id/textViewI55English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view54"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI55en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I55en"
+	            android:layout_below="@id/textViewI55English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI55Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI55en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI55es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I55es"
+	            android:layout_below="@id/textViewI55Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view55"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI55es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI55"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view55"
+	            android:layout_alignTop="@id/textViewI55English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I56 -->
+	        <TextView
+	            android:id="@+id/textViewI56English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view55"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI56en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I56en"
+	            android:layout_below="@id/textViewI56English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI56Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI56en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI56es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I56es"
+	            android:layout_below="@id/textViewI56Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view56"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI56es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI56"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view56"
+	            android:layout_alignTop="@id/textViewI56English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I57 -->
+	        <TextView
+	            android:id="@+id/textViewI57English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view56"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI57en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I57en"
+	            android:layout_below="@id/textViewI57English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI57Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI57en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI57es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I57es"
+	            android:layout_below="@id/textViewI57Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view57"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI57es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI57"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view57"
+	            android:layout_alignTop="@id/textViewI57English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I58 -->
+	        <TextView
+	            android:id="@+id/textViewI58English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view57"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI58en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I58en"
+	            android:layout_below="@id/textViewI58English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI58Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI58en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI58es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I58es"
+	            android:layout_below="@id/textViewI58Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view58"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI58es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI58"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view58"
+	            android:layout_alignTop="@id/textViewI58English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I59 -->
+	        <TextView
+	            android:id="@+id/textViewI59English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view58"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI59en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I59en"
+	            android:layout_below="@id/textViewI59English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI59Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI59en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI59es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I59es"
+	            android:layout_below="@id/textViewI59Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view59"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI57es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI59"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view59"
+	            android:layout_alignTop="@id/textViewI59English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I60 -->
+	        <TextView
+	            android:id="@+id/textViewI60English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view59"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI60en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I60en"
+	            android:layout_below="@id/textViewI60English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI60Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI60en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI60es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I60es"
+	            android:layout_below="@id/textViewI60Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view60"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI60es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI60"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view60"
+	            android:layout_alignTop="@id/textViewI60English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I61 -->
+	        <TextView
+	            android:id="@+id/textViewI61English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view60"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI61en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I61en"
+	            android:layout_below="@id/textViewI61English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI61Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI61en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI61es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I61es"
+	            android:layout_below="@id/textViewI61Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view61"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI61es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI61"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view61"
+	            android:layout_alignTop="@id/textViewI61English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I62 -->
+	        <TextView
+	            android:id="@+id/textViewI62English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view61"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI62en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I62en"
+	            android:layout_below="@id/textViewI62English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI62Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI62en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI62es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I62es"
+	            android:layout_below="@id/textViewI62Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view62"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI62es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI62"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view62"
+	            android:layout_alignTop="@id/textViewI62English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I63 -->
+	        <TextView
+	            android:id="@+id/textViewI63English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view62"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI63en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I63en"
+	            android:layout_below="@id/textViewI63English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI63Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI63en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI63es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I63es"
+	            android:layout_below="@id/textViewI63Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view63"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI63es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI63"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view63"
+	            android:layout_alignTop="@id/textViewI63English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I64 -->
+	        <TextView
+	            android:id="@+id/textViewI64English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view63"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI64en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I64en"
+	            android:layout_below="@id/textViewI64English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI64Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI64en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI64es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I64es"
+	            android:layout_below="@id/textViewI64Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view64"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI64es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI64"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view64"
+	            android:layout_alignTop="@id/textViewI64English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I65 -->
+	        <TextView
+	            android:id="@+id/textViewI65English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view64"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI65en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I65en"
+	            android:layout_below="@id/textViewI65English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI65Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI65en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI65es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I65es"
+	            android:layout_below="@id/textViewI65Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view65"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI65es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI65"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view65"
+	            android:layout_alignTop="@id/textViewI65English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I66 -->
+	        <TextView
+	            android:id="@+id/textViewI66English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view65"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI66en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I66en"
+	            android:layout_below="@id/textViewI66English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI66Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI66en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI66es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I66es"
+	            android:layout_below="@id/textViewI66Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view66"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI66es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI66"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view66"
+	            android:layout_alignTop="@id/textViewI66English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I67 -->
+	        <TextView
+	            android:id="@+id/textViewI67English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view66"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI67en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I67en"
+	            android:layout_below="@id/textViewI67English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI67Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI67en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI67es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I67es"
+	            android:layout_below="@id/textViewI67Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view67"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI67es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI67"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view67"
+	            android:layout_alignTop="@id/textViewI67English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I68 -->
+	        <TextView
+	            android:id="@+id/textViewI68English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view67"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI68en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I68en"
+	            android:layout_below="@id/textViewI68English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI68Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI68en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI68es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I68es"
+	            android:layout_below="@id/textViewI68Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view68"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI68es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI68"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view68"
+	            android:layout_alignTop="@id/textViewI68English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I69 -->
+	        <TextView
+	            android:id="@+id/textViewI69English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view68"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI69en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I69en"
+	            android:layout_below="@id/textViewI69English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI69Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI69en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI69es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I69es"
+	            android:layout_below="@id/textViewI69Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view69"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI69es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI69"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view69"
+	            android:layout_alignTop="@id/textViewI69English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        <!-- I70 -->
+	        <TextView
+	            android:id="@+id/textViewI70English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_below="@id/view69"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI70en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I70en"
+	            android:layout_below="@id/textViewI70English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI70Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI70en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI70es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I70es"
+	            android:layout_below="@id/textViewI70Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view70"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="15dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI70es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI70"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view70"
+	            android:layout_alignTop="@id/textViewI70English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	        
+	        
+		</RelativeLayout>
+		
+	</ScrollView>
+	
+    <RelativeLayout
+        android:id="@+id/LayoutBannerIdioms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:orientation="horizontal"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="5.0dip" >
+
+        <com.google.android.gms.ads.AdView 
+	        android:id="@+id/adView"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        ads:adUnitId="@string/banner_ad_unit_id"
+	        ads:adSize="BANNER"/>
+
+    </RelativeLayout>
+    
+    
+
+</RelativeLayout>

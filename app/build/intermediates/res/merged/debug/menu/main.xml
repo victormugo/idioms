@@ -1,0 +1,38 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.victormugo.idioms.Main" >
+
+    <item android:id="@+id/menu_item_share"
+        android:showAsAction="ifRoom"
+        android:title="Share"
+        android:actionProviderClass="android.widget.ShareActionProvider" />
+    
+    <!-- <item
+        android:id="@+id/menu_item_search"
+        android:icon="@drawable/search"
+        android:showAsAction="always"
+        android:title="search"
+        android:actionViewClass="android.widget.SearchView" /> --> 
+    
+    <item
+        android:id="@+id/action_example"
+        android:showAsAction="withText|ifRoom"
+        android:icon="@drawable/menu"
+        android:title="@string/description" >
+        
+        <menu xmlns:android="http://schemas.android.com/apk/res/android">
+		  <group android:id="@+id/group_popupmenu">
+		      <item android:id="@+id/menu1"
+		          android:title="About Us"/>
+		      <item android:id="@+id/menu2"
+		          android:title="Information"/>
+		      <item android:id="@+id/menu3"
+		          android:title="Feedback"/>
+		      <item android:id="@+id/menu4"
+		          android:title="Rate App"/>
+		  </group>
+		</menu>
+		</item>
+
+</menu>
+<!-- From: file:/C:/Users/victo_000/StudioProjects/idioms/app/src/main/res/menu/main.xml -->

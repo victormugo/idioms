@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+ 	android:layout_width="match_parent"
+ 	android:layout_height="match_parent"
+ 	android:background="#D2D7D3"
+ 	tools:context=".Info" >
+ 
+    <RelativeLayout 
+  		android:layout_width="match_parent"
+  		android:layout_height="wrap_content"
+  		android:background="#D2D7D3" >
+        
+        <TextView
+	        android:id="@+id/infoDescription"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:padding="10dp"
+	        android:text="@string/infoDescripcion"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+        <TextView
+	        android:id="@+id/infoDescription2"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:layout_below="@id/infoDescription"
+	        android:padding="10dp"
+	        android:text="@string/infoDescripcion2"
+	        android:textColor="#674172"
+	        android:textStyle="bold"
+	        android:textSize="17sp" />
+        
+        <RelativeLayout
+	        android:id="@+id/listViewI"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content"
+	        android:layout_below="@id/infoDescription2"
+	        android:layout_marginLeft="15dp"
+	        android:layout_marginRight="15dp"
+	        android:orientation="vertical" >
+			
+	        <!-- I1 -->
+	        <TextView
+	            android:id="@+id/textViewI1English"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/english"
+	            android:layout_marginTop="20dp"
+	            android:textColor="#674172" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1en"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I1en"
+	            android:textColor="#000"
+	            android:layout_below="@id/textViewI1English"
+	            android:layout_marginTop="5dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1Spanish"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:layout_below="@id/textViewI1en"
+	            android:text="@string/spanish"
+	            android:textColor="#674172"
+	            android:layout_marginTop="10dp" />
+	        
+	        <TextView
+	            android:id="@+id/textViewI1es"
+	            android:layout_width="match_parent"
+	            android:layout_height="wrap_content"
+	            android:text="@string/I1es"
+	            android:textColor="#000"
+	            android:layout_below="@id/textViewI1Spanish"
+	            android:layout_marginTop="5dp" />
+	        
+	        <View
+	            android:id="@+id/view1"
+				android:layout_width="match_parent"
+				android:layout_height="2dp"
+				android:layout_marginTop="20dp"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:layout_below="@id/textViewI1es"
+				android:background="#674172" />
+	        
+	        <ImageButton
+	            android:id="@+id/audioI1"
+	            android:layout_width="wrap_content"
+	            android:layout_height="wrap_content"
+	            android:layout_alignRight="@id/view1"
+	            android:layout_alignTop="@id/textViewI1English"
+	            android:background="@android:color/transparent"
+	            android:contentDescription="@string/description"
+	            android:src="@drawable/audio" />
+	    </RelativeLayout>
+        
+        <TextView
+	        android:id="@+id/infoDescription3"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:layout_below="@id/listViewI"
+	        android:padding="10dp"
+	        android:text="@string/infoDescripcion3"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+        <TextView
+            android:id="@+id/infoVersionTitulo"
+            android:layout_width="210dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_below="@id/infoDescription3"
+            android:padding="15dp"
+            android:text="@string/infoVersionTitulo"
+            android:textColor="#000"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+	    
+        <TextView
+	        android:id="@+id/infoVersionDescripcion"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignBottom="@+id/infoVersionTitulo"
+	        android:layout_alignParentRight="true"
+	        android:layout_toRightOf="@+id/infoVersionTitulo"
+	        android:padding="15dp"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+	    <ImageView
+	        android:id="@+id/infoIcon"
+	        android:layout_width="wrap_content"
+	        android:layout_height="45dp"
+	        android:layout_below="@id/infoVersionDescripcion"
+	        android:contentDescription="@string/description"
+	        android:src="@drawable/agoralanguages" />
+
+	    
+
+	</RelativeLayout>
+</ScrollView><!-- From: file:/C:/Users/victo_000/StudioProjects/idioms/app/src/main/res/layout/info.xml -->

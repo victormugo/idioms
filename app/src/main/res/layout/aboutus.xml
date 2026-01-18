@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+ 	android:layout_width="match_parent"
+ 	android:layout_height="match_parent"
+ 	android:background="#D2D7D3"
+ 	tools:context=".AboutUs" >
+ 
+    <RelativeLayout 
+  		android:layout_width="match_parent"
+  		android:layout_height="wrap_content"
+  		android:background="#D2D7D3" >
+    
+	    <ImageView
+	        android:id="@+id/iconoApp"
+	        android:layout_width="wrap_content"
+	        android:layout_height="45dp"
+	        android:layout_below="@+id/info2AcercaDe"
+	        android:layout_marginTop="20dp"
+	        android:contentDescription="@string/description"
+	        android:src="@drawable/agoralanguages" />
+	
+	    <TextView
+	        android:id="@+id/info2AcercaDe"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:layout_below="@+id/infoAcercaDe"
+	        android:paddingLeft="10dp"
+	        android:paddingRight="10dp"
+	        android:text="@string/descripcionAboutUs"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+	
+	    <TextView
+	        android:id="@+id/infoAcercaDe"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:layout_alignParentTop="true"
+	        android:gravity="center_vertical|center_horizontal"
+	        android:padding="10dp"
+	        android:text="@string/tituloAboutUs"
+	        android:textColor="#000"
+	        android:textSize="20sp"
+	        android:textStyle="bold" />
+
+	</RelativeLayout>
+</ScrollView>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+ 	android:layout_width="match_parent"
+ 	android:layout_height="match_parent"
+ 	android:background="#D2D7D3"
+ 	tools:context=".RateApp" >
+ 
+    <RelativeLayout 
+  		android:layout_width="match_parent"
+  		android:layout_height="wrap_content"
+  		android:background="#D2D7D3" >
+        
+        <TextView
+	        android:id="@+id/rateDescription"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:padding="10dp"
+	        android:text="@string/rateDescripcion"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+	    <Button
+	        android:id="@+id/rateButton"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_below="@+id/rateDescription"
+	        android:layout_centerHorizontal="true"
+	        android:background="#1F3A93"
+	        android:padding="20dp"
+	        android:text="@string/rateButton"
+	        android:layout_marginTop="50dp"
+	        android:layout_marginBottom="50dp"
+	        android:textColor="#fff"
+	        android:onClick="rateApp"
+	        android:textSize="20sp" />
+	    
+	    <ImageView
+	        android:id="@+id/rateIcon"
+	        android:layout_width="wrap_content"
+	        android:layout_height="45dp"
+	        android:layout_below="@id/rateButton"
+	        android:contentDescription="@string/description"
+	        android:src="@drawable/agoralanguages" />
+
+	</RelativeLayout>
+</ScrollView><!-- From: file:/C:/Users/victo_000/StudioProjects/idioms/app/src/main/res/layout/rateapp.xml -->

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+ 	android:layout_width="match_parent"
+ 	android:layout_height="match_parent"
+ 	android:background="#D2D7D3"
+ 	tools:context=".Feedback" >
+ 
+    <RelativeLayout 
+  		android:layout_width="match_parent"
+  		android:layout_height="wrap_content"
+  		android:background="#D2D7D3" >
+
+        <TextView
+	        android:id="@+id/feedbackDescription"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:padding="10dp"
+	        android:text="@string/feedbackDescripcion"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+        <TextView
+	        android:id="@+id/feedbackSocialNetwork"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:padding="10dp"
+	        android:layout_below="@id/feedbackDescription"
+	        android:text="@string/feedbackSocialNetwork"
+	        android:textColor="#674172"
+	        android:textSize="17sp" />
+        
+        <TextView
+	        android:id="@+id/feedbackSocialNetworkInfo"
+	        android:layout_width="257dp"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentLeft="true"
+	        android:layout_alignParentRight="true"
+	        android:padding="10dp"
+	        android:layout_below="@id/feedbackSocialNetwork"
+	        android:text="@string/feedbackSocialNetworkInfo"
+	        android:textColor="#000"
+	        android:textSize="17sp" />
+        
+	    <ImageView
+	        android:id="@+id/feedbackIcon"
+	        android:layout_width="wrap_content"
+	        android:layout_height="45dp"
+	        android:layout_below="@id/feedbackSocialNetworkInfo"
+	        android:contentDescription="@string/description"
+	        android:src="@drawable/agoralanguages" />
+
+	</RelativeLayout>
+</ScrollView><!-- From: file:/C:/Users/victo_000/StudioProjects/idioms/app/src/main/res/layout/feedback.xml -->

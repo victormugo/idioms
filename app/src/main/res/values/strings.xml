@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Idioms English Español</string>
+    <string name="description">Agora School of Languages</string>
+    <string name="web">agoralanguages.com</string>
+ 
+    <!-- Banner Admob -->
+    <string name="banner_ad_unit_id">ca-app-pub-5354050361031553/6920361428</string>
+    
+    <!-- About Us -->
+    <string name="tituloAboutUs">Agora School of Languages</string>
+    <string name="descripcionAboutUs">Agora School of Languages es un centro privado destinado a la enseñanza de idiomas. Nuestros objetivos principales son:\n\n<ul><li>Ofrecer una formación de calidad desde la convicción de que ocio y eficiencia son perfectamente conjugables en el aprendizaje de un idioma</li>\n\n<li>Potenciar los aspectos práctico y comunicativo de las lenguas teniendo en cuenta que el objetivo principal de todo estudiantes es entender y ser entendido</li>\n\n<li>Ampliar el horizonte personal, laboral y cultural de nuestros estudiantes desde el concepto de lengua como rasgo identificativo de un pueblo y herramienta de comunicación</li></ul></string>
+    
+    <!-- Information -->
+    <string name="infoDescripcion">Esta aplicación contiene una lista de más de 70 idioms.\n\nUn \'idiom\' es una frase hecha, refrán o proverbio.\nEncontrarás en primer lugar el \'idiom\' en inglés y a continuación su traducción al español junto con la posibilidad de poder escucharlo en inglés nativo.</string>
+    <string name="infoDescripcion2">FUNCIONAMIENTO:</string>
+    <string name="infoDescripcion3">En el ejemplo puedes ver el \'idiom\': \'A bird in the hand is worth two in the bush\' en inglés y su traducción al español: \'Más vale pájaro en mano que ciento volando\' con la posibilidad de poder esuchar el \'idiom\' en inglés nativo.</string>
+    <string name="infoVersionTitulo">Versión Aplicación: </string>
+    
+    <!-- Feedback -->
+    <string name="feedbackDescripcion">Puedes acceder a las diferentes redes sociales pertenecientes a AGORA SCHOOL OF LANGUAGES y dejar allí cualquier comentario sobre el uso y la utilidad de esta herramienta de aprendizaje. </string>
+    <string name="feedbackSocialNetwork">Redes sociales:</string>
+    <string name="feedbackSocialNetworkInfo"><b>Twitter:</b>\n@agoralanguages\n\n<b>Facebook:</b>\nagoralanguages\n\n<b>Google Plus:</b>\n+Agoralanguages\n\n<b>Blog:</b>\nblog.agoralanguages.com\n\n<b>Email:</b>\nagora.info@agoralanguages.com\n\n<b>Web:</b>\nhttp://agoralanguages.com</string>
+    
+     <!-- Rate App -->
+    <string name="rateDescripcion">Mediante este botón (Rate this App) puedes puntuar y valorar esta herramienta en Google Play Store. </string>
+    <string name="rateButton">Rate this App</string>
+    
+    <string name="english">ENGLISH</string>
+    <string name="spanish">ESPAÑOL</string>
+    
+    <!-- Idioms -->
+    <string name="I1en">A bird in the hand is worth two in the bush</string>
+    <string name="I1es">Más vale pájaro en mano que ciento volando</string>
+    
+    <string name="I2en">A cat in gloves catches no mice</string>
+    <string name="I2es">Gato con guantes no caza ratones</string>
+    
+    <string name="I3en">A stitch in time saves nine</string>
+    <string name="I3es">Más vale prevenir que curar</string>
+    
+    <string name="I4en">A word is enough to the wise</string>
+    <string name="I4es">A buen entendedor, pocas palabras bastan</string>
+    
+    <string name="I5en">Actions speak louder than words</string>
+    <string name="I5es">Los hechos valen más que las palabras</string>
+    
+    <string name="I6en">Add insult to injury</string>
+    <string name="I6es">Para colmo de males</string>
+    
+    <string name="I7en">All cats are grey in the dark</string>
+    <string name="I7es">Por la noche todos los gatos son pardos</string>
+    
+    <string name="I8en">All griefs with bread are less</string>
+    <string name="I8es">Las penas con pan son menos</string>
+    
+    <string name="I9en">All roads lead to Rome</string>
+    <string name="I9es">Todos los caminos conducen a Roma</string>
+    
+    <string name="I10en">All that glitters is not gold</string>
+    <string name="I10es">No es oro todo lo que reluce</string>
+    
+    <string name="I11en">An eye for an eye, a tooth for a tooth</string>
+    <string name="I11es">Ojo por ojo y diente por diente</string>
+    
+    <string name="I12en">Barking dogs never bite</string>
+    <string name="I12es">Perro ladrador, poco mordedor</string>
+    
+    <string name="I13en">Better late than never</string>
+    <string name="I13es">Más vale tarde que nunca</string>
+    
+    <string name="I14en">Better safe than sorry</string>
+    <string name="I14es">Más vale pervenir que curar</string>
+    
+    <string name="I15en">Better the devil you know than the devil you don’t know</string>
+    <string name="I15es">Más vale malo conocido que bueno por conocer</string>
+    
+    <string name="I16en">Birds of a feather flock together</string>
+    <string name="I16es">Dios los cría y ellos se juntan</string>
+    
+    <string name="I17en">Bite off more than you can chew</string>
+    <string name="I17es">El que mucho abarca poco aprieta</string>
+    
+    <string name="I18en">Cat got your tongue?</string>
+    <string name="I18es">¿Te ha comido la lengua el gato?</string>
+    
+    <string name="I19en">It costs an arm and a leg</string>
+    <string name="I19es">Cuesta un ojo de la cara</string>
+    
+    <string name="I20en">Cut corners</string>
+    <string name="I20es">Cortar presupuesto</string>
+    
+    <string name="I21en">Don’t bite the hand that feeds you</string>
+    <string name="I21es">No le muerdas la mano a quien te da de comer</string>
+    
+    <string name="I22en">Don’t count your chickens before they are hatched</string>
+    <string name="I22es">No cantes victoria antes de tiempo</string>
+    
+    <string name="I23en">Don’t look a gift-horse in the mouth</string>
+    <string name="I23es">A caballo regalado no le mires el dentado</string>
+    
+    <string name="I24en">Don’t put all your eggs in one basket</string>
+    <string name="I24es">No te lo juegues todo a una sola carta</string>
+    
+    <string name="I25en">Early to bed, early to rise, makes the man healthy, wealthy and wise</string>
+    <string name="I25es">A quien madruga, Dios lo ayuda</string>
+    
+    <string name="I26en">Easier said than done</string>
+    <string name="I26es">Más fácil decirlo que hacerlo</string>
+    
+    <string name="I27en">Every cloud has a silver lining</string>
+    <string name="I27es">No hay mal que por bien no venga</string>
+    
+    <string name="I28en">Every law has its loophole</string>
+    <string name="I28es">Hecha la ley, hecha la trampa</string>
+    
+    <string name="I29en">Every time the sheep bleats, it loses a mouthful</string>
+    <string name="I29es">Oveja que bala, bocado pierde</string>
+    
+    <string name="I30en">Experience is the mother of knowledge</string>
+    <string name="I30es">La experiencia es la madre de la ciencia</string>
+    
+    <string name="I31en">Feeling under the weather</string>
+    <string name="I31es">No sentirse bien</string>
+    
+    <string name="I32en">Finding a needle in a haystack</string>
+    <string name="I32es">Buscar una aguja en un pajar</string>
+    
+    <string name="I33en">Get something off your chest</string>
+    <string name="I33es">Desahogarse</string>
+    
+    <string name="I34en">Give a dog a bad name and hang it</string>
+    <string name="I34es">Por un perro que mate, mataperros me llamaron</string>
+    
+    <string name="I35en">Give it a whirl</string>
+    <string name="I35es">Intentar algo</string>
+    
+    <string name="I36en">He who laughs last, laughs best</string>
+    <string name="I36es">Quien ríe último ríe mejor</string>
+    
+    <string name="I37en">Hear it on the grapevine</string>
+    <string name="I37es">Saberlo de oídas (rumores)</string>
+    
+    <string name="I38en">In for a penny, in for a pound</string>
+    <string name="I38es">De perdidos al río</string>
+    
+    <string name="I39en">In the nick of time</string>
+    <string name="I39es">Justo a tiempo</string>
+    
+    <string name="I40en">It never rains, but it pours</string>
+    <string name="I40es">Las desgracias nunca vienen solas</string>
+    
+    <string name="I41en">It’s no good crying over spilt milk</string>
+    <string name="I41es">A lo hecho, pecho</string>
+    
+    <string name="I42en">It’s the last straw that breaks the camel’s back</string>
+    <string name="I42es">Es la gota que colma el vaso</string>
+    
+    <string name="I43en">Kill two birds with one stone</string>
+    <string name="I43es">Matar dos pájaros de un tiro</string>
+    
+    <string name="I44en">Let the cat out the bag</string>
+    <string name="I44es">Irse de la lengua</string>
+    
+    <string name="I45en">Like father, like son</string>
+    <string name="I45es">De tal palo, tal astilla</string>
+    
+    <string name="I46en">Lose your marbles</string>
+    <string name="I46es">Volverte loco</string>
+    
+    <string name="I47en">Miss the boat</string>
+    <string name="I47es">Perder el tren</string>
+    
+    <string name="I48en">More haste, less speed..</string>
+    <string name="I48es">Vísteme despacio que tengo prisa</string>
+    
+    <string name="I49en">Much ado about nothing</string>
+    <string name="I49es">Mucho ruido y pocas nueces</string>
+    
+    <string name="I50en">No news is good news</string>
+    <string name="I50es">La falta de noticias es una buena noticia</string>
+    
+    <string name="I51en">Nothing ventured, nothing gained</string>
+    <string name="I51es">Quien no arriesga, no gana</string>
+    
+    <string name="I52en">Once bitten, twice shy</string>
+    <string name="I52es">Gato escaldado, del agua fría huye</string>
+    
+    <string name="I53en">Once in a blue moon</string>
+    <string name="I53es">Muy de vez en cuando</string>
+    
+    <string name="I54en">Play second fiddle</string>
+    <string name="I54es">Estar a la sombra</string>
+    
+    <string name="I55en">Rome wasn’t built in a day</string>
+    <string name="I55es">Roma no se hizo en un día</string>
+    
+    <string name="I56en">See eye to eye</string>
+    <string name="I56es">Estar de acuerdo</string>
+    
+    <string name="I57en">Sit on the fence</string>
+    <string name="I57es">Nadar entre dos aguas</string>
+    
+    <string name="I58en">Sleep on it</string>
+    <string name="I58es">Consultarlo con la almohada</string>
+    
+    <string name="I59en">Speak of the devil!</string>
+    <string name="I59es">¡Hablando del rey de Roma…!</string>
+    
+    <string name="I60en">Stick your nose into something</string>
+    <string name="I60es">Meter las narices en algo</string>
+    
+    <string name="I61en">Take it easy</string>
+    <string name="I61es">Relájate</string>
+    
+    <string name="I62en">Take with a pinch of salt</string>
+    <string name="I62es">Tomarlo con cautela</string>
+    
+    <string name="I63en">The early bird catches the worm</string>
+    <string name="I63es">A quien madruga, Dios le ayuda</string>
+    
+    <string name="I64en">To be in red</string>
+    <string name="I64es">Estar en números rojos</string>
+    
+    <string name="I65en">To be two-faced</string>
+    <string name="I65es">Tener dos caras</string>
+    
+    <string name="I66en">To beat about/around the bush</string>
+    <string name="I66es">Irse por las ramas</string>
+    
+    <string name="I67en">To kick the bucket</string>
+    <string name="I67es">Estirar la pata</string>
+    
+    <string name="I68en">To not see the wood for the trees</string>
+    <string name="I68es">Los árboles no te dejen ver el bosque</string>
+    
+    <string name="I69en">You can’t judge a book by its cover</string>
+    <string name="I69es">Las apariencias engañan</string>
+    
+    <string name="I70en">You can’t make a silk purse out of a sow’s ear</string>
+    <string name="I70es">Aunque la mona se vista de seda, mona se queda</string>
+    
+</resources>
